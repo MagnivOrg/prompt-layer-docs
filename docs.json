@@ -743,6 +743,30 @@
     {
       "source": "/sdks/evals/scorers/custom-code",
       "destination": "/sdks/evals/scorers/overview#custom-code"
+    },
+    {
+      "source": "/languages/integrations",
+      "destination": "/features/observability/traces/integrations"
+    },
+    {
+      "source": "/languages/opentelemetry",
+      "destination": "/features/observability/traces/opentelemetry"
+    },
+    {
+      "source": "/integrations/opentelemetry",
+      "destination": "/features/observability/traces/opentelemetry"
+    },
+    {
+      "source": "/languages/mcp",
+      "destination": "/agents/overview"
+    },
+    {
+      "source": "/reference/rest-api-reference",
+      "destination": "/reference/introduction"
+    },
+    {
+      "source": "/running-requests/promptlayer-run-workflow",
+      "destination": "/sdks/python#running-workflows"
     }
   ]
 }
